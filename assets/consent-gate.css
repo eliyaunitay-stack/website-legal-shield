@@ -1,0 +1,36 @@
+/* Neutral starting styles for consent-gate.js. Replace the custom properties with the
+   host site's tokens (font, colors, radius, spacing) so the banner looks native. */
+#cg-banner {
+  --cg-bg: Canvas; --cg-fg: CanvasText; --cg-accent: #1f4fd1; --cg-radius: 12px;
+  position: fixed; inset-inline: 1rem; inset-block-end: 1rem; z-index: 2147483000;
+  max-inline-size: 34rem; margin-inline-start: auto;
+  padding: 1.25rem; border-radius: var(--cg-radius);
+  background: var(--cg-bg); color: var(--cg-fg);
+  box-shadow: 0 8px 32px rgb(0 0 0 / .18); border: 1px solid rgb(127 127 127 / .3);
+  font: inherit; line-height: 1.5;
+}
+#cg-banner h2 { margin: 0 0 .5rem; font-size: 1.125rem; }
+#cg-banner p { margin: 0 0 .75rem; }
+#cg-banner a { color: inherit; text-decoration: underline; }
+#cg-banner fieldset { border: 0; padding: 0; margin: 0 0 .75rem; display: grid; gap: .5rem; }
+#cg-banner [hidden] { display: none; }
+#cg-banner legend { font-weight: 600; margin-bottom: .25rem; }
+#cg-banner label { display: flex; gap: .5rem; align-items: flex-start; }
+#cg-banner input[type=checkbox] { inline-size: 1.25rem; block-size: 1.25rem; margin-top: .15rem; }
+#cg-banner .cg-actions { display: flex; flex-wrap: wrap; gap: .5rem; }
+/* Accept and Reject share one style on purpose: equal prominence. */
+#cg-banner .cg-btn {
+  flex: 1 1 8rem; min-block-size: 44px; padding: .5rem 1rem; border-radius: calc(var(--cg-radius) / 1.5);
+  border: 2px solid var(--cg-accent); background: var(--cg-accent); color: #fff; font: inherit; font-weight: 600; cursor: pointer;
+}
+#cg-banner .cg-link {
+  flex-basis: 100%; min-block-size: 44px; background: none; border: 0; color: inherit; text-decoration: underline; font: inherit; cursor: pointer;
+}
+#cg-banner :focus-visible, .cg-embed :focus-visible { outline: 3px solid var(--cg-accent, #1f4fd1); outline-offset: 2px; }
+.cg-embed {
+  display: grid; place-content: center; gap: .75rem; text-align: center; padding: 1.5rem;
+  min-block-size: 12rem; background: rgb(127 127 127 / .12); border-radius: 8px;
+}
+.cg-embed button { min-block-size: 44px; padding: .5rem 1rem; font: inherit; cursor: pointer; }
+@media (prefers-reduced-motion: no-preference) { #cg-banner { animation: cg-in .2s ease-out; } }
+@keyframes cg-in { from { opacity: 0; transform: translateY(8px); } }
