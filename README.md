@@ -33,7 +33,7 @@ website-legal-shield/
 **Claude Code**: copy the folder into your skills directory:
 
 ```bash
-git clone https://github.com/<you>/website-legal-shield ~/.claude/skills/website-legal-shield
+git clone https://github.com/eliyaunitay-stack/website-legal-shield ~/.claude/skills/website-legal-shield
 ```
 
 (or into `.claude/skills/` inside a project to scope it to that project).
