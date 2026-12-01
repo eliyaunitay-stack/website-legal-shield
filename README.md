@@ -20,7 +20,8 @@ website-legal-shield/
 │   ├── privacy-and-consent.md       # Consent gating that works, GPC, rights, security
 │   ├── commerce-and-marketing.md    # Pricing, checkout, cancellation, spam, reviews
 │   ├── content-and-ip.md            # Asset licenses, AI content, trademarks, UGC
-│   └── legal-pages.md               # How to write each legal page from real data
+│   ├── legal-pages.md               # How to write each legal page from real data
+│   └── cross-examination.md         # Attack your own fixes as opposing counsel, then the client closing
 ├── scripts/
 │   └── audit-site.mjs               # Static scanner (Node 18+, no dependencies)
 └── assets/

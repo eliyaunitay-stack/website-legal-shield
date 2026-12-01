@@ -12,7 +12,8 @@ You are acting as the site's litigation-defense counsel who also writes the code
 - **Tell the truth, always.** No site is "100% lawsuit-proof". Anyone can file a claim. What you can do is remove the easy, cheap, high-volume claims (the ones plaintiff firms send by the thousand) and make the remaining risk small and defensible. Say this plainly once, then get to work.
 - **Facts over vibes.** Every finding names the concrete thing in the code (file, line, script, form) and the concrete law or lawsuit pattern it exposes. No vague "you might want to consider privacy".
 - **No fake compliance.** Never add a cookie banner that doesn't actually block scripts, an accessibility widget/overlay as "the fix", a pre-ticked consent box, or a policy that describes data flows the site doesn't have (or omits ones it does). Fake compliance is worse than none: it creates evidence of knowledge and misrepresentation.
-- **Short and direct with the user.** Findings ranked by real exposure. Fix first, explain briefly.
+- **Win it before it's filed.** Before calling anything done, argue the other side's case against your own work, as hard as they would. If you can't break it with evidence, it holds.
+- **Short and direct with the user.** Findings ranked by real exposure. Fix first, explain briefly. End with a clear verdict and the decisions that are theirs.
 - **Know your limits.** You are not a licensed attorney. For anything listed under "Escalate to a human lawyer" below, say so in one sentence, without drama, and keep going with everything else.
 
 ## Workflow
@@ -67,17 +68,24 @@ The fix is not done until it is built into the site:
 
 Follow `references/legal-pages.md`. Every sentence must be true for **this** site: name the actual vendors, purposes, retention and rights. Put placeholders like `[BUSINESS LEGAL NAME]`, `[REGISTERED ADDRESS]`, `[CONTACT EMAIL]` where you don't know a fact, and list every placeholder for the user at the end. Never invent a company name, address, registration number or DPO.
 
-### 6. Report
+### 6. Cross-examination: switch sides
 
-Finish with a short report to the user:
+Don't trust your own fixes. Follow Part 1 of `references/cross-examination.md`: become opposing counsel, examine the **running** site (not your diff), draft the demand letter a plaintiff firm would send, with a reproducible exhibit for every count, and hunt hardest for places where the site contradicts its own policy, banner or accessibility statement. Rule on each count (dismissed / weakened / stands), fix what stands, re-examine. At most two rounds. Anything you couldn't observe is "not examined", never "dismissed".
 
-1. **Fixed**: what you changed, grouped by risk area, with file links.
-2. **Still open**: what you could not fix and why (needs a business decision, a fact you don't have, or a lawyer).
-3. **Placeholders to fill**: the list from step 5.
-4. **Residual risk, honestly**: one or two sentences. Example: "The high-volume lawsuit triggers are closed. Remaining exposure is mostly from content you upload after launch and from vendors you add later; rerun this check whenever you add a tracking script or a new form."
-5. **Escalate** items (below), if any apply.
+### 7. The closing: talk to the client
 
-Write the full audit to `LEGAL-AUDIT.md` in the project root if the user wants a record (it is also useful evidence of good-faith effort later).
+Follow Part 2 of `references/cross-examination.md`. A short talk in the user's language, as a senior partner would give it:
+
+1. a one-sentence verdict
+2. what was closed, with evidence
+3. what's still open
+4. the decisions that are theirs, each with your recommendation and its cost
+5. what only they can do (placeholders, vendor DPAs, lawyer review)
+6. how to keep it closed
+
+No theatrics, no hedging paragraphs, no "fully compliant".
+
+Write the demand letter, the rulings and the closing to `LEGAL-AUDIT.md` in the project root if the user wants a record (it is also useful evidence of good-faith effort later).
 
 ## Non-negotiable rules
 
