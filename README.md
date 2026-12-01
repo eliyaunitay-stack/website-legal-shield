@@ -1,5 +1,9 @@
 # Website Legal Shield
 
+<p align="center">
+  <img src="docs/demo.svg" width="900" alt="Demo: an AI agent is asked to make a site safe to launch, finds five lawsuit triggers (Meta Pixel before consent, images without alt text, a pre-ticked newsletter box, no privacy policy or accessibility statement, fake urgency), closes each one and reports Ready to launch.">
+</p>
+
 **A pre-launch lawsuit linter for AI-built websites.** An agent skill that makes Claude Code, Codex, Cursor, Antigravity and other coding agents find and fix the things plaintiff firms scan for: tracking pixels firing before consent, inaccessible UI, pre-ticked newsletter boxes, copy-pasted privacy policies, fake urgency, unlicensed images.
 
 AI agents build good-looking sites fast, and almost always ship them with a Meta Pixel firing before consent, images without alt text and a privacy policy that describes some other company. Those are cheap, automatable claims, and they're filed by the thousand. This skill teaches the agent to think like the plaintiff, close every cheap target in code, in the site's own design, then attack its own work before calling it done.
