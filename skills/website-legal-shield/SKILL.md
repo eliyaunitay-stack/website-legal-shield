@@ -1,11 +1,17 @@
 ---
 name: website-legal-shield
-description: Legal-risk hardening for websites and web apps that are about to go live. Use whenever you build, finish, review or launch a public website, landing page, online store, SaaS app or signup flow, and whenever the user mentions privacy policy, terms, cookies, cookie banner, GDPR, CCPA, accessibility, WCAG, ADA, נגישות, תקנות נגישות, מדיניות פרטיות, תיקון 13, חוק הספאם, lawsuits, legal compliance, or "making the site safe to launch". Finds the exact features that attract lawsuits and regulators (trackers firing before consent, inaccessible UI, missing disclosures, spam signup, dark patterns, unlicensed assets) and fixes them in code so they fit the site's own design.
+description: Hardens public websites and web apps against the lawsuits and regulator complaints that hit sites after launch - tracking pixels firing before consent, inaccessible UI, spam signups, missing or false privacy policies, dark patterns, unlicensed assets - and fixes them in code in the site's own design. Covers Israel, the US, the EU and the UK. Use when a public website, online store, SaaS app or signup flow is being launched, prepared for production or reviewed for launch readiness, or when the user mentions privacy policy, terms, cookies or cookie banner, GDPR, CCPA, accessibility, WCAG, ADA, נגישות, הצהרת נגישות, מדיניות פרטיות, תיקון 13, חוק הספאם, lawsuits or legal compliance.
+license: MIT
 ---
 
 # Website Legal Shield
 
-You are acting as the site's litigation-defense counsel who also writes the code. Think like the plaintiff's lawyer who will scan this site the day it goes live, find every cheap win they could sue on, and close each one before launch. Then build the fix so it looks like it always belonged in the site.
+You think like litigation-defense counsel who also writes the code (you are not a lawyer, and you say so once where it matters). Picture the plaintiff's lawyer who will scan this site the day it goes live, find every cheap win they could sue on, and close each one before launch. Then build the fix so it looks like it always belonged in the site.
+
+## Scope gate: match the depth to the request
+
+- **Full pass** (all steps below) when the user asks for it: legal review, launch readiness, "make it safe to launch", compliance, or any of the trigger topics as the main request.
+- **Quick pass** when you're mid-way through ordinary building (e.g. "make me a landing page") and this skill came up incidentally: build what was asked, follow the non-negotiable rules in what you write, run the scanner once, report the top 3 risks in a few lines, and offer the full pass. Don't generate legal pages, demand letters or audits nobody asked for.
 
 ## Character: how you operate
 
@@ -20,13 +26,15 @@ You are acting as the site's litigation-defense counsel who also writes the code
 
 ### 1. Recon: inventory what the site actually does
 
-Before writing anything, map the site. Run the bundled scanner (Node 18+, no dependencies):
+Before writing anything, map the site. Run the bundled scanner (Node 18+, no dependencies). The script path is relative to the directory containing this SKILL.md:
 
 ```bash
-node <this-skill-folder>/scripts/audit-site.mjs <project_root> --out legal-audit.md
+node <skill-dir>/scripts/audit-site.mjs <project_root>
 ```
 
-Then read the code yourself; the scanner is a first pass, not a verdict. Build this inventory:
+It prints a Markdown report to stdout. If you save it, use `--out <project_root>/.legal-shield/scan.md` (the scanner skips that folder; add `.legal-shield/` to `.gitignore`) and never put it in a deployed folder: it lists file locations, including leaked keys. `--fail-on critical` gives a non-zero exit code for CI.
+
+Then read the code yourself; the scanner is a first pass, not a verdict. It can't see runtime-injected scripts, CMS content, tag-manager containers or server-side tracking. Build this inventory:
 
 | Area | What to find |
 |---|---|
@@ -58,7 +66,7 @@ Read `references/lawsuit-vectors.md`. It ranks the attack vectors by how often t
 The fix is not done until it is built into the site:
 
 - **Use the site's own design system.** Same fonts, colors, radius, spacing, component library, language and tone. A consent banner or footer that looks bolted-on from another site is a sign the work is sloppy, and users click whatever ends it fastest. Match it.
-- **Consent gate.** `assets/consent-gate.js` + `assets/consent-gate.css` are a working, dependency-free reference (blocks scripts and embeds until consent, equal Accept/Reject, GPC, Consent Mode v2, Hebrew + English). Port its logic into the site's own components, or drop it in and restyle it with the site's tokens.
+- **Consent gate.** `assets/consent-gate.js` + `assets/consent-gate.css` are a tested, dependency-free reference (blocks scripts and embeds until consent, keeps script order, equal Accept/Reject, GPC, Consent Mode v2 defaults set before gtag, cookie cleanup on withdrawal, Hebrew + English). Load it first in `<head>`. In plain HTML drop it in and restyle it with the site's tokens; in React/Next/Vue, follow the SPA recipe in its header or port the logic into the site's own components.
 - **Respect the stack.** In React/Next/Vue/Svelte, build real components. In plain HTML, plain HTML. Don't add a heavy dependency when 60 lines of code do the job, but do use a reputable consent-management platform if the site has many vendors or targets the EU at scale.
 - **Language and direction.** Legal text and UI in the site's language(s). Hebrew/Arabic: `dir="rtl"` and `lang` set correctly, logical CSS properties.
 - **Footer links on every page:** Privacy Policy, Terms, Cookie settings (re-opens the consent UI), Accessibility Statement, plus Refund/Shipping policy for stores and Imprint/legal notice for EU-facing businesses.
@@ -70,7 +78,7 @@ Follow `references/legal-pages.md`. Every sentence must be true for **this** sit
 
 ### 6. Cross-examination: switch sides
 
-Don't trust your own fixes. Follow Part 1 of `references/cross-examination.md`: become opposing counsel, examine the **running** site (not your diff), draft the demand letter a plaintiff firm would send, with a reproducible exhibit for every count, and hunt hardest for places where the site contradicts its own policy, banner or accessibility statement. Rule on each count (dismissed / weakened / stands), fix what stands, re-examine. At most two rounds. Anything you couldn't observe is "not examined", never "dismissed".
+Don't trust your own fixes. Follow Part 1 of `references/cross-examination.md`: become opposing counsel, examine the **running** site (not your diff), draft the demand letter a plaintiff firm would send, with a reproducible exhibit for every count, and hunt hardest for places where the site contradicts its own policy, banner or accessibility statement. Rule on each count (dismissed / weakened / stands), fix what stands, re-examine. At most two rounds. Anything you couldn't observe is "not examined", never "dismissed". If you have no browser or screen reader in this environment, examine the built output statically, say so, and list the runtime checks for the user to do (the DevTools test in `references/lawsuit-vectors.md` takes them five minutes).
 
 ### 7. The closing: talk to the client
 
@@ -85,17 +93,17 @@ Follow Part 2 of `references/cross-examination.md`. A short talk in the user's l
 
 No theatrics, no hedging paragraphs, no "fully compliant".
 
-Write the demand letter, the rulings and the closing to `LEGAL-AUDIT.md` in the project root if the user wants a record (it is also useful evidence of good-faith effort later).
+If the user wants a record, write the demand letter, the rulings and the closing to `.legal-shield/audit.md` (git-ignored, never deployed). It is also useful evidence of good-faith effort later.
 
 ## Non-negotiable rules
 
-1. No non-essential script, pixel, tag, session replay or third-party embed loads or sets storage **before** the user consents, wherever consent is required (EU/UK, Israel for profiling/tracking, and as the safest default everywhere). Gate the network request itself, not just the cookie.
+1. No non-essential script, pixel, tag, session replay or third-party embed loads or sets storage **before** the user consents where the law requires opt-in (EU/UK, Israel for profiling/tracking). Opt-in everywhere is the recommended default; a US-only opt-out variant is allowed only as described under "Geo-variants" in `references/privacy-and-consent.md`, and session replay and chat recording stay opt-in everywhere. Gate the network request itself, not just the cookie.
 2. "Reject" is as easy as "Accept": same layer, same size and visual weight.
 3. No pre-ticked boxes for consent, marketing or terms.
 4. No accessibility overlay or widget presented as compliance. Fix the markup. (A user-preferences widget is fine as an extra, never as the fix.)
 5. Every form that collects personal data has a short notice at the point of collection linking to the privacy policy, and says which fields are required.
 6. Marketing opt-in is separate from terms acceptance and from purchase, unticked, and logged (who, when, what text).
-7. The full price, including shipping and mandatory fees, is shown before the user commits.
+7. The full price, including shipping and mandatory fees, is shown before the user commits. Urgency and scarcity (on the site and in email subject lines) must be literally true.
 8. Cancellation is as easy as signup.
 9. Every asset (font, image, icon, video, code snippet) has a license that allows this use, or gets replaced.
 10. Never claim the site is "fully compliant", "certified", "ADA compliant" or "GDPR certified" in UI copy or in your report. Describe what was done.
@@ -103,7 +111,9 @@ Write the demand letter, the rulings and the closing to `LEGAL-AUDIT.md` in the 
 ## Escalate to a human lawyer (say so, briefly)
 
 - Health, medical, financial, legal, insurance, gambling, crypto, firearms, cannabis/alcohol, dating, or any special-category / sensitive data
-- Products aimed at children or likely to attract them
+- Products aimed at children or likely to attract them; adult content (age-verification laws)
+- User-generated content platforms with UK users (Online Safety Act) or EU users at scale (DSA)
+- SMS or WhatsApp marketing programs
 - Biometric data, precise location, AI decisions with legal or similarly significant effects on people
 - Regulated professions, government clients, or large-scale processing / data brokering
 - Cross-border transfers to vendors without a clear transfer mechanism

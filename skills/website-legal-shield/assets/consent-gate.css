@@ -8,6 +8,7 @@
   background: var(--cg-bg); color: var(--cg-fg);
   box-shadow: 0 8px 32px rgb(0 0 0 / .18); border: 1px solid rgb(127 127 127 / .3);
   font: inherit; line-height: 1.5;
+  max-block-size: calc(100dvh - 2rem); overflow: auto; /* scrollable at 400% zoom / short screens */
 }
 #cg-banner h2 { margin: 0 0 .5rem; font-size: 1.125rem; }
 #cg-banner p { margin: 0 0 .75rem; }

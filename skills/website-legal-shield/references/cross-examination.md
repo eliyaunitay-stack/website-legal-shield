@@ -57,7 +57,7 @@ Every count that **Stands** and is fixable in code: go back and fix it, then exa
 
 Anything you could not examine (server-side tracking, email sequences in an external tool, CMS content not in the repo, production-only scripts added through a tag manager) gets listed as **Not examined**. Never mark it dismissed.
 
-Keep the full letter and rulings in `LEGAL-AUDIT.md` if the user wants a record. Don't paste it into chat; it feeds the closing.
+Keep the full letter and rulings in `.legal-shield/audit.md` (git-ignored, never deployed) if the user wants a record. Don't paste it into chat; it feeds the closing.
 
 ---
 

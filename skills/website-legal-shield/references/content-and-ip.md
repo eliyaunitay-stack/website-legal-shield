@@ -20,7 +20,7 @@ For each image, video, audio, font, icon set, illustration, and code snippet, re
 - Avoid generating images that reproduce recognizable characters, artworks, logos, or real people's likeness. Generic, original compositions only.
 - Don't generate or publish photos of "real customers", "our team" or "our office" that are fake. That's deceptive. Use real photos or clearly illustrative imagery.
 - Pure AI output may not be protected by copyright (US Copyright Office position), so the business may not own it exclusively. Tell the user if brand assets (logo) are AI-generated: they should have a human designer modify it or consider registration advice.
-- AI chatbots on the site: disclose that users are talking to an AI (EU AI Act Art. 50 transparency, several US state laws such as California and Utah for certain contexts), add "answers may be inaccurate" for informational bots, and never let it give binding offers (airline chatbot liability, Moffatt v. Air Canada, 2024).
+- AI chatbots on the site: disclose that users are talking to an AI (EU AI Act Art. 50 transparency duties, applicable from 2 Aug 2026; check whether the Digital Omnibus changed Art. 50(2) labeling; several US state laws such as California and Utah for certain contexts), add "answers may be inaccurate" for informational bots, and never let it give binding offers (airline chatbot liability, Moffatt v. Air Canada, 2024).
 
 ## Trademarks and names
 - Don't use competitors' brand names in copy, meta tags, or ad keywords in a misleading way. Comparative claims must be true and verifiable.
@@ -31,6 +31,7 @@ For each image, video, audio, font, icon set, illustration, and code snippet, re
 - Terms: users grant a license to the content, warrant they own it, and agree to content rules.
 - A **report/flag** button on UGC and a published notice-and-takedown process.
 - US: register a DMCA designated agent with the Copyright Office (small fee, renew every 3 years) and publish the agent's contact. Without registration, no safe harbor.
+- UK Online Safety Act: user-to-user services with UK users need illegal-content and children's risk assessments, reporting tools and (for adult content) age assurance. **Escalate.**
 - EU DSA (hosting services): notice-and-action mechanism, statement of reasons to users when removing content, single point of contact, terms explaining moderation.
 - Moderate before publication where defamation or harassment risk is high (reviews of named people, forums).
 - Image uploads: strip EXIF location metadata.

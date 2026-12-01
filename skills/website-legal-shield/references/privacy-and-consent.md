@@ -40,6 +40,9 @@ The single most common technical failure behind privacy suits: **the banner exis
 - If set: treat as opt-out of sale/share/targeted advertising (suppress marketing pixels and ad personalization). For California users, show that the signal was honored (e.g. "Your opt-out preference signal was honored").
 - Implementing it globally is simpler and safe.
 
+### Using the bundled gate
+`assets/consent-gate.js` must load **first in `<head>`**, before any Google tag: it creates `dataLayer`/`gtag` and sets Consent Mode v2 defaults to denied at load. Gated scripts keep their order (external ones finish loading before the next one runs). On withdrawal it deletes known vendor cookies and reloads. For proof of consent, log each choice server-side through `onChange` (who, when, which categories, policy version). In React/Next, don't let it rewrite framework-owned nodes: render vendor components conditionally on `ConsentGate.get()` (recipe in the file header).
+
 ### Geo-variants
 One strict flow worldwide is simplest and safest. If the business insists on lighter US behavior (opt-out model), geo-target by IP: EU/UK/IL and unknown get opt-in; US gets notice + "Do Not Sell or Share" + GPC. Even then, gate session replay and chat recording behind consent everywhere (wiretap risk is opt-in-shaped).
 

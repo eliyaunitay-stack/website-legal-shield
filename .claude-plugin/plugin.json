@@ -1,0 +1,10 @@
+{
+  "name": "website-legal-shield",
+  "version": "1.1.0",
+  "description": "Hardens AI-built websites against common lawsuits before launch: consent-gated tracking, WCAG 2.2 accessibility, spam law, honest privacy policies, consumer law and asset licensing (Israel, US, EU, UK). Not legal advice.",
+  "author": { "name": "eliyaunitay-stack", "url": "https://github.com/eliyaunitay-stack" },
+  "homepage": "https://github.com/eliyaunitay-stack/website-legal-shield",
+  "repository": "https://github.com/eliyaunitay-stack/website-legal-shield",
+  "license": "MIT",
+  "keywords": ["legal", "compliance", "accessibility", "wcag", "gdpr", "ccpa", "cookie-consent", "privacy", "ada", "israel"]
+}

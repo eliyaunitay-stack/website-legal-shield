@@ -54,7 +54,7 @@ Per `commerce-and-marketing.md`: cancellation window and how to cancel (all chan
 Per `accessibility.md`.
 
 ## Imprint / Legal notice (EU-facing businesses, mandatory in Germany/Austria)
-Legal name, legal form, representative, address, email, phone, register court + number, VAT ID, supervisory authority/professional rules where applicable, ODR/consumer dispute-resolution statement where required.
+Legal name, legal form, representative, address, email, phone, register court + number, VAT ID, supervisory authority/professional rules where applicable. **Do not add a link to the EU ODR platform**: Regulation (EU) 2024/3228 repealed it and the platform closed on 20 July 2025; remove existing ODR links. Keep any national ADR-body information that national law still requires.
 
 ## Do Not Sell or Share / Your Privacy Choices page (US, if applicable)
 Explains the opt-out, a toggle or form that actually works (and suppresses pixels for that user), GPC notice. Footer link text: "Do Not Sell or Share My Personal Information" or "Your Privacy Choices" with the CPPA's toggle icon.

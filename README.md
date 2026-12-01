@@ -1,62 +1,88 @@
 # Website Legal Shield
 
-An agent skill that hardens AI-built websites against the lawsuits and regulator complaints that hit sites right after launch: tracking without consent, inaccessible UI, spam signups, missing or false policies, dark patterns, unlicensed assets.
+**A pre-launch lawsuit linter for AI-built websites.** An agent skill that makes Claude Code, Codex, Cursor, Antigravity and other coding agents find and fix the things plaintiff firms scan for: tracking pixels firing before consent, inaccessible UI, pre-ticked newsletter boxes, copy-pasted privacy policies, fake urgency, unlicensed images.
 
-AI coding agents (Claude Code, Codex, Antigravity, Cursor…) build good-looking sites fast, and almost always ship them with a Meta Pixel firing before consent, images without alt text, a pre-ticked newsletter box and a copy-pasted privacy policy. Plaintiff firms scan for exactly those things by the thousand. This skill teaches the agent to think like that plaintiff, find every cheap target, and fix it in code so it fits the site's own design.
+AI agents build good-looking sites fast, and almost always ship them with a Meta Pixel firing before consent, images without alt text and a privacy policy that describes some other company. Those are cheap, automatable claims, and they're filed by the thousand. This skill teaches the agent to think like the plaintiff, close every cheap target in code, in the site's own design, then attack its own work before calling it done.
 
-**Covers:** global baseline · Israel (Amendment 13, IS 5568 accessibility, Spam Law s.30A, Consumer Protection s.14C) · USA (ADA, CIPA/wiretap pixel suits, CCPA + state privacy laws, GPC, COPPA, CAN-SPAM, TCPA, auto-renewal, FTC reviews rule) · EU (GDPR, ePrivacy cookies, European Accessibility Act, consumer rights, DSA, AI Act transparency) · UK (UK GDPR, PECR as amended by the DUA Act 2025, DMCC Act).
+> **Not legal advice, no guarantees.** No site is lawsuit-proof. This removes the high-volume, easy-win claims and tells you plainly when you need a real lawyer. Laws checked as of December 2026.
 
-> **Honest limits.** No site is 100% lawsuit-proof, and this is not legal advice. The skill removes the high-volume, easy-win claims and tells you when something needs a real lawyer. Laws were checked as of December 2026.
+## Install
+
+**Claude Code** (plugin):
+
+```bash
+claude plugin marketplace add eliyaunitay-stack/website-legal-shield
+claude plugin install website-legal-shield@legal-shield
+```
+
+**Any agent** (Codex, Cursor, Antigravity, Gemini CLI, Copilot and 30+ more) with the GitHub CLI:
+
+```bash
+gh skill install eliyaunitay-stack/website-legal-shield website-legal-shield
+```
+
+or with the `skills` CLI:
+
+```bash
+npx skills add eliyaunitay-stack/website-legal-shield
+```
+
+**Manual:** copy `skills/website-legal-shield/` into your agent's skills folder: `~/.claude/skills/` (Claude Code), `~/.agents/skills/` or `.agents/skills/` (Codex), `.agents/skills/` in the workspace (Antigravity). For agents without skills support, add to `AGENTS.md` / `GEMINI.md`: *"Before launching any website, follow `path/to/website-legal-shield/SKILL.md`."*
+
+## Use
+
+Ask:
+
+> "Make this site legally safe to launch in Israel and the US."
+
+When the skill comes up while you're just building ("make me a landing page"), it does a quick pass: follows the rules in what it writes, scans once, and reports the top risks. The full pass runs when you ask for it:
+
+1. Recon (scanner + reading the code)
+2. Which laws apply
+3. The plaintiff's playbook
+4. Fixes in code
+5. Honest legal pages
+6. Cross-examination: it switches sides, drafts the demand letter against its own work, and fixes what stands
+7. A short closing with a verdict and the decisions that are yours
+
+Run the scanner alone (Node 18+, no dependencies):
+
+```bash
+node skills/website-legal-shield/scripts/audit-site.mjs ./my-site
+node skills/website-legal-shield/scripts/audit-site.mjs ./my-site --fail-on critical   # CI gate
+```
+
+## Covers
+
+| | |
+|---|---|
+| **Israel** | Privacy Amendment 13 (incl. compensation without proof of damage), IS 5568 accessibility, Spam Law s.30A, distance sales s.14C (homepage cancellation link, the chat 4-month trap) |
+| **USA** | ADA + California Unruh, CIPA/wiretap pixel suits, CCPA + ~20 state privacy laws, GPC, COPPA, CAN-SPAM + Washington CEMA subject-line suits, TCPA, auto-renewal, FTC reviews rule |
+| **EU** | GDPR, ePrivacy cookies, European Accessibility Act, consumer rights incl. the withdrawal button, DSA, AI Act transparency |
+| **UK** | UK GDPR + DUA Act 2025, PECR analytics exemption, DMCC Act, Online Safety Act |
 
 ## What's inside
 
 ```
-website-legal-shield/
-├── SKILL.md                         # Persona, workflow, non-negotiable rules
-├── references/
-│   ├── lawsuit-vectors.md           # The plaintiff's playbook, ranked by real claim volume
-│   ├── jurisdictions.md             # Which law applies + per-market requirements
-│   ├── accessibility.md             # WCAG 2.2 AA in code, accessibility statement
-│   ├── privacy-and-consent.md       # Consent gating that works, GPC, rights, security
-│   ├── commerce-and-marketing.md    # Pricing, checkout, cancellation, spam, reviews
-│   ├── content-and-ip.md            # Asset licenses, AI content, trademarks, UGC
-│   ├── legal-pages.md               # How to write each legal page from real data
-│   └── cross-examination.md         # Attack your own fixes as opposing counsel, then the client closing
-├── scripts/
-│   └── audit-site.mjs               # Static scanner (Node 18+, no dependencies)
-└── assets/
-    ├── consent-gate.js              # Dependency-free consent gate (HE/EN, GPC, Consent Mode v2)
-    └── consent-gate.css             # Neutral styles to restyle with the site's tokens
-```
-
-## Install
-
-**Claude Code**: copy the folder into your skills directory:
-
-```bash
-git clone https://github.com/eliyaunitay-stack/website-legal-shield ~/.claude/skills/website-legal-shield
-```
-
-(or into `.claude/skills/` inside a project to scope it to that project).
-
-**Codex, Antigravity and other agents that support the Agent Skills (`SKILL.md`) format**: clone it into that agent's skills directory. For agents without skills support, add a line to `AGENTS.md` / `GEMINI.md`: *"Before launching or finishing any website, follow `path/to/website-legal-shield/SKILL.md`."*
-
-## Use
-
-Just build or finish a site; the skill triggers on launch/compliance/privacy/accessibility topics. Or ask directly:
-
-> "Make this site legally safe to launch in Israel and the US."
-
-Run the scanner on its own:
-
-```bash
-node scripts/audit-site.mjs ./my-site --out legal-audit.md
+skills/website-legal-shield/
+├── SKILL.md                       # Persona, scope gate, 7-step workflow, non-negotiable rules
+├── references/                    # Loaded only when needed
+│   ├── lawsuit-vectors.md         # The plaintiff's playbook, ranked
+│   ├── jurisdictions.md           # Which law applies + per-market requirements
+│   ├── accessibility.md           # WCAG 2.2 AA in code, accessibility statement
+│   ├── privacy-and-consent.md     # Consent gating that works, GPC, rights, security
+│   ├── commerce-and-marketing.md  # Pricing, checkout, cancellation, email/SMS, reviews
+│   ├── content-and-ip.md          # Asset licenses, AI content, trademarks, UGC
+│   ├── legal-pages.md             # Writing each legal page from real data
+│   └── cross-examination.md       # Attack your own work, then brief the client
+├── scripts/audit-site.mjs         # Static scanner
+└── assets/consent-gate.{js,css}   # Dependency-free consent gate (HE/EN, GPC, Consent Mode v2)
 ```
 
 ## בעברית
 
-סקיל לסוכני קוד שמגן על אתרים שנבנו עם AI מפני התביעות הנפוצות ביותר אחרי עלייה לאוויר: תביעות נגישות (תקן 5568), חוק הספאם, תיקון 13 לחוק הגנת הפרטיות, עוגיות ופיקסלים בלי הסכמה, הגנת הצרכן במכירה מרחוק, תמונות ופונטים בלי רישיון, וגם ADA, ‏GDPR ו־CCPA לאתרים שמוכרים לחו"ל. הסוכן חושב כמו עורך הדין של התובע, מוצא כל נקודת תורפה ומתקן אותה בקוד בעיצוב של האתר עצמו. הסקיל לא מבטיח 100% ואינו ייעוץ משפטי: הוא סוגר את התביעות הזולות והנפוצות ואומר מתי צריך עורך דין אמיתי.
+סקיל לסוכני קוד שמגן על אתרים שנבנו עם AI מפני התביעות הנפוצות ביותר אחרי עלייה לאוויר: תביעות נגישות (תקן 5568), חוק הספאם, תיקון 13 לחוק הגנת הפרטיות (כולל פיצוי בלי הוכחת נזק), עוגיות ופיקסלים בלי הסכמה, מכירה מרחוק (קישור ביטול בדף הבית), תמונות ופונטים בלי רישיון, וגם ADA, ‏GDPR ו־CCPA לאתרים שמוכרים לחו"ל. הסוכן חושב כמו עורך הדין של התובע, מתקן בקוד בעיצוב של האתר, תוקף את העבודה של עצמו ומסכם לך בשפה פשוטה מה סגור, מה פתוח ומה ההחלטות שלך. זה לא ייעוץ משפטי ואין הבטחה של 100%.
 
 ## License
 
-MIT
+MIT. Provided as is, without warranty. Not legal advice.

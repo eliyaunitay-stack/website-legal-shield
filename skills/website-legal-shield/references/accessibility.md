@@ -1,12 +1,12 @@
 # Accessibility: build it, don't bolt it on
 
-Target **WCAG 2.2 Level AA**. It satisfies Israel's IS 5568 (WCAG 2.0 AA), US ADA practice (WCAG 2.1 AA) and the EU's EN 301 549 (WCAG 2.2) at once.
+Target **WCAG 2.2 Level AA**. It covers the WCAG success criteria behind Israel's IS 5568 (based on WCAG 2.0 AA, with Israeli adaptations: check the standard itself for anything beyond WCAG, and still produce valid markup even though 2.2 dropped 4.1.1 Parsing), US ADA practice (WCAG 2.1 AA) and the EU's EN 301 549. Note: EN 301 549 v4.1.1 (WCAG 2.2) was published in Sept 2026, but until it is cited in the EU Official Journal, presumption of conformity under the EAA still rests on v3.2.1 (WCAG 2.1 AA). Building to 2.2 covers both.
 
 Automated tools (axe, Lighthouse, WAVE) catch roughly a third of issues. Plaintiffs use the same tools, so passing them is the floor, not the goal. Then check by keyboard and screen reader.
 
 ## Never
 
-- Never present an overlay/widget (accessiBe, UserWay, EqualWeb-style toolbars, etc.) as the solution. The FTC fined accessiBe $1M in 2025 over compliance claims, and about a quarter of 2026 US suits targeted sites with a widget installed. If the user insists on a widget for user preferences, fine, but the markup must be fixed regardless and the widget must not interfere with screen readers.
+- Never present an overlay/widget (accessiBe, UserWay, EqualWeb-style toolbars, etc.) as the solution. The FTC fined accessiBe $1M in 2025 over compliance claims, and lawsuit trackers (e.g. UsableNet) keep recording a large share of suits against sites that already had a widget installed. If the user insists on a widget for user preferences, fine, but the markup must be fixed regardless and the widget must not interfere with screen readers.
 - Never remove focus outlines without a visible replacement.
 - Never convey information by color alone.
 - Never use `<div onclick>` for controls.
