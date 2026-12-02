@@ -1,110 +1,135 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 790" width="1200" height="790" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img" aria-labelledby="t d">
 <title id="t">website-legal-shield demo</title>
-<desc id="d">An AI coding agent is asked to make a site safe to launch. It finds five lawsuit triggers (a Meta Pixel firing before consent, images without alt text, a pre-ticked newsletter box, missing privacy policy and accessibility statement, fake urgency), fixes each one, cross-examines its work, and reports: Ready to launch.</desc>
+<desc id="d">An AI coding agent is asked to make a site safe to launch. Lawsuit exposure climbs into the red as it finds five triggers: a Meta Pixel firing before consent, images without alt text, a pre-ticked newsletter box, a missing privacy policy and accessibility statement, and fake urgency. It closes each one, exposure drops to low, it cross-examines its own fixes and reports: Ready to launch. Not legal advice.</desc>
 <defs>
   <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fbfbfd"/><stop offset="1" stop-color="#eef0f5"/></linearGradient>
-  <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="24" stdDeviation="28" flood-color="#1d1d1f" flood-opacity=".14"/></filter>
+  <linearGradient id="gBar" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ff9500"/><stop offset="1" stop-color="#ff3b30"/></linearGradient>
+  <radialGradient id="gRed"><stop offset="0" stop-color="#ff3b30" stop-opacity=".16"/><stop offset="1" stop-color="#ff3b30" stop-opacity="0"/></radialGradient>
+  <radialGradient id="gGreen"><stop offset="0" stop-color="#34c759" stop-opacity=".2"/><stop offset="1" stop-color="#34c759" stop-opacity="0"/></radialGradient>
+  <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="26" stdDeviation="30" flood-color="#1d1d1f" flood-opacity=".13"/></filter>
 </defs>
 <style>
 g{transform-box:fill-box}
-@keyframes k0{0%,0.588%{opacity:0;transform:translateY(6px)}3.235%,93.529%{opacity:1;transform:none}96.176%,100%{opacity:0;transform:none}}
-@keyframes type{0%,4.118%{transform:scaleX(0)}14.706%,93.529%{transform:scaleX(1)}100%{transform:scaleX(1)}}
-@keyframes caret{0%,4.118%{transform:translateX(0)}14.706%,100%{transform:translateX(622.1999999999999px)}}
-@keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}
-@keyframes pfade{0%,93.529%{opacity:1}96.176%,100%{opacity:0}}
+@keyframes k0{0.000%{opacity:0}20.000%{opacity:0}30.000%{opacity:1}43.333%{opacity:1}57.778%{opacity:0}100.000%{opacity:0}}
+@keyframes k1{0.000%{opacity:0}54.444%{opacity:0}62.222%{opacity:1}92.222%{opacity:1}95.000%{opacity:0}100.000%{opacity:0}}
+@keyframes k2{0%,0.556%{opacity:0;transform:translateY(8px)}5.000%,92.222%{opacity:1;transform:none}95.000%,100%{opacity:0;transform:none}}
+@keyframes type{0%,4.444%{transform:scaleX(0)}14.444%,100%{transform:scaleX(1)}}
+@keyframes caret{0%,4.444%{transform:translateX(0)}14.444%,100%{transform:translateX(622.1999999999999px)}}
+@keyframes pfade{0%,92.222%{opacity:1}95.000%,100%{opacity:0}}
 @keyframes spin{to{transform:rotate(360deg)}}
-@keyframes k1{0%,16.471%{opacity:0;transform:translateY(0px)}19.118%,28.824%{opacity:1;transform:none}31.471%,100%{opacity:0;transform:none}}
-@keyframes k2{0%,30.588%{opacity:0;transform:translateY(0px)}33.235%,39.412%{opacity:1;transform:none}42.059%,100%{opacity:0;transform:none}}
-@keyframes k3{0%,41.176%{opacity:0;transform:translateY(0px)}43.824%,62.353%{opacity:1;transform:none}65.000%,100%{opacity:0;transform:none}}
-@keyframes k4{0%,64.118%{opacity:0;transform:translateY(0px)}66.765%,70.588%{opacity:1;transform:none}73.235%,100%{opacity:0;transform:none}}
-@keyframes k5{0%,19.412%{opacity:0;transform:translateY(6px)}22.059%,42.353%{opacity:1;transform:none}45.000%,100%{opacity:0;transform:none}}
-@keyframes k6{0%,42.353%{opacity:0;transform:translateY(0px)}45.000%,93.529%{opacity:1;transform:none}96.176%,100%{opacity:0;transform:none}}
-@keyframes k7{0%,21.647%{opacity:0;transform:translateY(6px)}24.294%,46.000%{opacity:1;transform:none}48.647%,100%{opacity:0;transform:none}}
-@keyframes k8{0%,46.000%{opacity:0;transform:translateY(0px)}48.647%,93.529%{opacity:1;transform:none}96.176%,100%{opacity:0;transform:none}}
-@keyframes k9{0%,23.882%{opacity:0;transform:translateY(6px)}26.529%,49.647%{opacity:1;transform:none}52.294%,100%{opacity:0;transform:none}}
-@keyframes k10{0%,49.647%{opacity:0;transform:translateY(0px)}52.294%,93.529%{opacity:1;transform:none}96.176%,100%{opacity:0;transform:none}}
-@keyframes k11{0%,26.118%{opacity:0;transform:translateY(6px)}28.765%,53.294%{opacity:1;transform:none}55.941%,100%{opacity:0;transform:none}}
-@keyframes k12{0%,53.294%{opacity:0;transform:translateY(0px)}55.941%,93.529%{opacity:1;transform:none}96.176%,100%{opacity:0;transform:none}}
-@keyframes k13{0%,28.353%{opacity:0;transform:translateY(6px)}31.000%,56.941%{opacity:1;transform:none}59.588%,100%{opacity:0;transform:none}}
-@keyframes k14{0%,56.941%{opacity:0;transform:translateY(0px)}59.588%,93.529%{opacity:1;transform:none}96.176%,100%{opacity:0;transform:none}}
-@keyframes k15{0%,72.353%{opacity:0;transform:translateY(10px)}75.000%,93.529%{opacity:1;transform:none}96.176%,100%{opacity:0;transform:none}}
-@media (prefers-reduced-motion: reduce){*{animation:none!important}.fin{opacity:1!important;transform:none!important}.tmp,.caret{display:none}}
+@keyframes k3{0.000%{opacity:1}20.000%{opacity:1}22.222%{opacity:0}100.000%{opacity:0}}
+@keyframes k4{0%,16.111%{opacity:0;transform:translateY(0px)}18.333%,28.333%{opacity:1;transform:none}31.111%,100%{opacity:0;transform:none}}
+@keyframes k5{0%,30.000%{opacity:0;transform:translateY(0px)}32.222%,38.889%{opacity:1;transform:none}41.667%,100%{opacity:0;transform:none}}
+@keyframes k6{0%,40.000%{opacity:0;transform:translateY(0px)}42.222%,57.778%{opacity:1;transform:none}60.556%,100%{opacity:0;transform:none}}
+@keyframes k7{0%,59.444%{opacity:0;transform:translateY(0px)}61.667%,67.778%{opacity:1;transform:none}70.556%,100%{opacity:0;transform:none}}
+@keyframes k8{0.000%{opacity:1}53.333%{opacity:1}57.222%{opacity:0}100.000%{opacity:0}}
+@keyframes k9{0%,17.222%{opacity:0;transform:translateY(0px)}20.000%,92.222%{opacity:1;transform:none}95.000%,100%{opacity:0;transform:none}}
+@keyframes k10{0.000%{transform:scaleX(0)}18.889%{transform:scaleX(0)}20.833%{transform:scaleX(0.2)}23.056%{transform:scaleX(0.4)}25.278%{transform:scaleX(0.6)}27.500%{transform:scaleX(0.8)}29.722%{transform:scaleX(1)}41.111%{transform:scaleX(1)}43.056%{transform:scaleX(0.8)}46.389%{transform:scaleX(0.6)}49.722%{transform:scaleX(0.4)}53.056%{transform:scaleX(0.19999999999999996)}56.389%{transform:scaleX(0.08)}92.222%{transform:scaleX(0.08)}100.000%{transform:scaleX(0.08)}}
+@keyframes k11{0.000%{transform:scaleX(0)}18.889%{transform:scaleX(0)}20.833%{transform:scaleX(0.2)}23.056%{transform:scaleX(0.4)}25.278%{transform:scaleX(0.6)}27.500%{transform:scaleX(0.8)}29.722%{transform:scaleX(1)}41.111%{transform:scaleX(1)}43.056%{transform:scaleX(0.8)}46.389%{transform:scaleX(0.6)}49.722%{transform:scaleX(0.4)}53.056%{transform:scaleX(0.19999999999999996)}56.389%{transform:scaleX(0.08)}92.222%{transform:scaleX(0.08)}100.000%{transform:scaleX(0.08)}}
+@keyframes k12{0%,25.556%{opacity:0;transform:translateY(0px)}27.222%,55.000%{opacity:1;transform:none}57.778%,100%{opacity:0;transform:none}}
+@keyframes k13{0%,56.667%{opacity:0;transform:translateY(0px)}58.889%,92.222%{opacity:1;transform:none}95.000%,100%{opacity:0;transform:none}}
+@keyframes k14{0%,18.889%{opacity:0;transform:translateY(10px)}21.944%,41.111%{opacity:1;transform:none}43.889%,100%{opacity:0;transform:none}}
+@keyframes k15{0.000%{transform:scale(0)}41.111%{transform:scale(0)}42.500%{transform:scale(1.18)}43.611%{transform:scale(1)}100.000%{transform:scale(1)}}
+@keyframes k16{0%,41.111%{opacity:0;transform:translateY(0px)}43.056%,92.222%{opacity:1;transform:none}95.000%,100%{opacity:0;transform:none}}
+@keyframes k17{0%,21.111%{opacity:0;transform:translateY(10px)}24.167%,44.444%{opacity:1;transform:none}47.222%,100%{opacity:0;transform:none}}
+@keyframes k18{0.000%{transform:scale(0)}44.444%{transform:scale(0)}45.833%{transform:scale(1.18)}46.944%{transform:scale(1)}100.000%{transform:scale(1)}}
+@keyframes k19{0%,44.444%{opacity:0;transform:translateY(0px)}46.389%,92.222%{opacity:1;transform:none}95.000%,100%{opacity:0;transform:none}}
+@keyframes k20{0%,23.333%{opacity:0;transform:translateY(10px)}26.389%,47.778%{opacity:1;transform:none}50.556%,100%{opacity:0;transform:none}}
+@keyframes k21{0.000%{transform:scale(0)}47.778%{transform:scale(0)}49.167%{transform:scale(1.18)}50.278%{transform:scale(1)}100.000%{transform:scale(1)}}
+@keyframes k22{0%,47.778%{opacity:0;transform:translateY(0px)}49.722%,92.222%{opacity:1;transform:none}95.000%,100%{opacity:0;transform:none}}
+@keyframes k23{0%,25.556%{opacity:0;transform:translateY(10px)}28.611%,51.111%{opacity:1;transform:none}53.889%,100%{opacity:0;transform:none}}
+@keyframes k24{0.000%{transform:scale(0)}51.111%{transform:scale(0)}52.500%{transform:scale(1.18)}53.611%{transform:scale(1)}100.000%{transform:scale(1)}}
+@keyframes k25{0%,51.111%{opacity:0;transform:translateY(0px)}53.056%,92.222%{opacity:1;transform:none}95.000%,100%{opacity:0;transform:none}}
+@keyframes k26{0%,27.778%{opacity:0;transform:translateY(10px)}30.833%,54.444%{opacity:1;transform:none}57.222%,100%{opacity:0;transform:none}}
+@keyframes k27{0.000%{transform:scale(0)}54.444%{transform:scale(0)}55.833%{transform:scale(1.18)}56.944%{transform:scale(1)}100.000%{transform:scale(1)}}
+@keyframes k28{0%,54.444%{opacity:0;transform:translateY(0px)}56.389%,92.222%{opacity:1;transform:none}95.000%,100%{opacity:0;transform:none}}
+@keyframes k29{0.000%{stroke-dashoffset:101}70.833%{stroke-dashoffset:101}74.722%{stroke-dashoffset:0}100.000%{stroke-dashoffset:0}}
+@keyframes k30{0.000%{stroke-dashoffset:26}73.889%{stroke-dashoffset:26}76.389%{stroke-dashoffset:0}100.000%{stroke-dashoffset:0}}
+@keyframes k31{0.000%{opacity:0}74.167%{opacity:0}76.111%{opacity:1}100.000%{opacity:1}}
+@keyframes k32{0%,70.000%{opacity:0;transform:translateY(14px)}73.889%,92.222%{opacity:1;transform:none}95.000%,100%{opacity:0;transform:none}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}.fin,.finGlow,.fill{opacity:1!important;transform:none!important}.draw{stroke-dashoffset:0!important}.lowbar{transform:scaleX(.08)!important}.tmp,.caret{display:none}}
 </style>
-<rect width="1200" height="790" fill="url(#bg)"/>
-<g class="fin" style="animation:k0 17s cubic-bezier(.2,.8,.2,1) infinite;opacity:0">
-  <text x="600" y="86" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI', 'Helvetica Neue', Inter, Arial, sans-serif" font-size="46" font-weight="700" letter-spacing="-1.2" fill="#1d1d1f">Launch without the lawsuit bait.</text>
-  <text x="600" y="128" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI', 'Helvetica Neue', Inter, Arial, sans-serif" font-size="20" fill="#6e6e73">An agent skill for Claude Code, Codex, Cursor and 30+ more.</text>
-</g><g filter="url(#shadow)">
-  <rect x="150" y="176" width="900" height="570" rx="20" fill="#ffffff"/>
-</g>
-<rect x="150" y="176" width="900" height="570" rx="20" fill="none" stroke="#e5e5ea"/>
+<rect width="1200" height="800" fill="url(#bg)"/>
+<ellipse cx="600" cy="466" rx="580" ry="380" fill="url(#gRed)"  style="animation:k0 18s cubic-bezier(.22,1,.36,1) infinite;"/><ellipse cx="600" cy="466" rx="580" ry="380" fill="url(#gGreen)" class="finGlow" style="animation:k1 18s cubic-bezier(.22,1,.36,1) infinite;"/><g class="fin" style="animation:k2 18s cubic-bezier(.22,1,.36,1) infinite;opacity:0">
+  <text x="600" y="88" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI Variable Display', 'Segoe UI', 'Helvetica Neue', Inter, Arial, sans-serif" font-size="48" font-weight="700" letter-spacing="-1.4" fill="#1d1d1f">Launch without the lawsuit bait.</text>
+  <text x="600" y="130" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI Variable Display', 'Segoe UI', 'Helvetica Neue', Inter, Arial, sans-serif" font-size="20" fill="#6e6e73">An agent skill for Claude Code, Codex, Cursor and 30+ more.</text>
+</g><g filter="url(#shadow)"><rect x="150" y="176" width="900" height="580" rx="22" fill="#ffffff"/></g>
+<rect x="150.5" y="176.5" width="899" height="579" rx="22" fill="none" stroke="#e5e5ea"/>
 <path d="M150 228h900" stroke="#f0f0f3"/>
 <circle cx="176" cy="202" r="7" fill="#ff5f57"/>
 <circle cx="200" cy="202" r="7" fill="#febc2e"/>
 <circle cx="224" cy="202" r="7" fill="#28c840"/>
-<text x="600" y="208" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI', 'Helvetica Neue', Inter, Arial, sans-serif" font-size="15" font-weight="500" fill="#8e8e93">my-store — claude</text><g style="animation:pfade 17s linear infinite">
-  <text x="198" y="280" font-family="'SF Mono', ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace" font-size="21" font-weight="600" fill="#0071e3">❯</text>
-  <clipPath id="typeclip"><rect x="226" y="254" width="626.1999999999999" height="36" style="transform-box:fill-box;transform-origin:left;animation:type 17s steps(51) infinite"/></clipPath>
-  <text x="226" y="280" font-family="'SF Mono', ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace" font-size="21" fill="#1d1d1f" textLength="622.1999999999999" lengthAdjust="spacingAndGlyphs" clip-path="url(#typeclip)">Make this site safe to launch in Israel and the US.</text>
-  <g class="caret" style="animation:caret 17s steps(51) infinite"><rect x="228" y="260" width="2.5" height="26" rx="1" fill="#0071e3" style="animation:blink 1s step-end infinite"/></g>
-</g><g class="tmp" style="animation:k1 17s cubic-bezier(.2,.8,.2,1) infinite;opacity:0"><g transform="translate(206 328)"><g style="animation:spin .9s linear infinite"><circle r="8" fill="none" stroke="#d1d1d6" stroke-width="2.5"/><path d="M0 -8a8 8 0 0 1 8 8" fill="none" stroke="#0071e3" stroke-width="2.5" stroke-linecap="round"/></g></g><text x="226" y="334" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI', 'Helvetica Neue', Inter, Arial, sans-serif" font-size="18" fill="#6e6e73">Scanning the site like a plaintiff’s lawyer…</text></g><g class="tmp" style="animation:k2 17s cubic-bezier(.2,.8,.2,1) infinite;opacity:0"><text x="198" y="334" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI', 'Helvetica Neue', Inter, Arial, sans-serif" font-size="18" font-weight="600" fill="#1d1d1f">5 lawsuit triggers found</text></g><g class="tmp" style="animation:k3 17s cubic-bezier(.2,.8,.2,1) infinite;opacity:0"><g transform="translate(206 328)"><g style="animation:spin .9s linear infinite"><circle r="8" fill="none" stroke="#d1d1d6" stroke-width="2.5"/><path d="M0 -8a8 8 0 0 1 8 8" fill="none" stroke="#0071e3" stroke-width="2.5" stroke-linecap="round"/></g></g><text x="226" y="334" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI', 'Helvetica Neue', Inter, Arial, sans-serif" font-size="18" fill="#6e6e73">Fixing them in your site’s own design…</text></g><g class="tmp" style="animation:k4 17s cubic-bezier(.2,.8,.2,1) infinite;opacity:0"><g transform="translate(206 328)"><g style="animation:spin .9s linear infinite"><circle r="8" fill="none" stroke="#d1d1d6" stroke-width="2.5"/><path d="M0 -8a8 8 0 0 1 8 8" fill="none" stroke="#0071e3" stroke-width="2.5" stroke-linecap="round"/></g></g><text x="226" y="334" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI', 'Helvetica Neue', Inter, Arial, sans-serif" font-size="18" fill="#6e6e73">Cross-examining its own work…</text></g><g class="tmp" style="animation:k5 17s cubic-bezier(.2,.8,.2,1) infinite;opacity:0">
-    <circle cx="206" cy="384" r="7" fill="#ff3b30"/>
-    <text x="228" y="390" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI', 'Helvetica Neue', Inter, Arial, sans-serif" font-size="19" fill="#1d1d1f">Meta Pixel fires before cookie consent</text>
-    <rect x="902.4" y="368" width="99.6" height="30" rx="15" fill="#ffe9e7"/>
-    <text x="952.2" y="388" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI', 'Helvetica Neue', Inter, Arial, sans-serif" font-size="15" font-weight="600" fill="#ff3b30">Critical</text>
-  </g><g class="fin" style="animation:k6 17s cubic-bezier(.2,.8,.2,1) infinite;opacity:0">
-    <circle cx="206" cy="384" r="10" fill="#34c759"/>
-    <path d="M201.5 384l3 3.2 6-6.4" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-    <text x="228" y="390" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI', 'Helvetica Neue', Inter, Arial, sans-serif" font-size="19" fill="#8e8e93">Meta Pixel fires before cookie consent</text>
-    <rect x="920" y="368" width="82" height="30" rx="15" fill="#e3f9e8"/>
-    <text x="961" y="388" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI', 'Helvetica Neue', Inter, Arial, sans-serif" font-size="15" font-weight="600" fill="#1f9d48">Closed</text>
-  </g><g class="tmp" style="animation:k7 17s cubic-bezier(.2,.8,.2,1) infinite;opacity:0">
-    <circle cx="206" cy="434" r="7" fill="#ff9500"/>
-    <text x="228" y="440" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI', 'Helvetica Neue', Inter, Arial, sans-serif" font-size="19" fill="#1d1d1f">14 images without alt text</text>
-    <rect x="939.2" y="418" width="62.8" height="30" rx="15" fill="#fff2df"/>
-    <text x="970.6" y="438" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI', 'Helvetica Neue', Inter, Arial, sans-serif" font-size="15" font-weight="600" fill="#ff9500">High</text>
-  </g><g class="fin" style="animation:k8 17s cubic-bezier(.2,.8,.2,1) infinite;opacity:0">
-    <circle cx="206" cy="434" r="10" fill="#34c759"/>
-    <path d="M201.5 434l3 3.2 6-6.4" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-    <text x="228" y="440" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI', 'Helvetica Neue', Inter, Arial, sans-serif" font-size="19" fill="#8e8e93">14 images without alt text</text>
-    <rect x="920" y="418" width="82" height="30" rx="15" fill="#e3f9e8"/>
-    <text x="961" y="438" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI', 'Helvetica Neue', Inter, Arial, sans-serif" font-size="15" font-weight="600" fill="#1f9d48">Closed</text>
-  </g><g class="tmp" style="animation:k9 17s cubic-bezier(.2,.8,.2,1) infinite;opacity:0">
-    <circle cx="206" cy="484" r="7" fill="#ff9500"/>
-    <text x="228" y="490" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI', 'Helvetica Neue', Inter, Arial, sans-serif" font-size="19" fill="#1d1d1f">Newsletter checkbox is pre-ticked</text>
-    <rect x="939.2" y="468" width="62.8" height="30" rx="15" fill="#fff2df"/>
-    <text x="970.6" y="488" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI', 'Helvetica Neue', Inter, Arial, sans-serif" font-size="15" font-weight="600" fill="#ff9500">High</text>
-  </g><g class="fin" style="animation:k10 17s cubic-bezier(.2,.8,.2,1) infinite;opacity:0">
-    <circle cx="206" cy="484" r="10" fill="#34c759"/>
-    <path d="M201.5 484l3 3.2 6-6.4" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-    <text x="228" y="490" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI', 'Helvetica Neue', Inter, Arial, sans-serif" font-size="19" fill="#8e8e93">Newsletter checkbox is pre-ticked</text>
-    <rect x="920" y="468" width="82" height="30" rx="15" fill="#e3f9e8"/>
-    <text x="961" y="488" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI', 'Helvetica Neue', Inter, Arial, sans-serif" font-size="15" font-weight="600" fill="#1f9d48">Closed</text>
-  </g><g class="tmp" style="animation:k11 17s cubic-bezier(.2,.8,.2,1) infinite;opacity:0">
-    <circle cx="206" cy="534" r="7" fill="#ff9500"/>
-    <text x="228" y="540" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI', 'Helvetica Neue', Inter, Arial, sans-serif" font-size="19" fill="#1d1d1f">No privacy policy or accessibility statement</text>
-    <rect x="939.2" y="518" width="62.8" height="30" rx="15" fill="#fff2df"/>
-    <text x="970.6" y="538" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI', 'Helvetica Neue', Inter, Arial, sans-serif" font-size="15" font-weight="600" fill="#ff9500">High</text>
-  </g><g class="fin" style="animation:k12 17s cubic-bezier(.2,.8,.2,1) infinite;opacity:0">
-    <circle cx="206" cy="534" r="10" fill="#34c759"/>
-    <path d="M201.5 534l3 3.2 6-6.4" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-    <text x="228" y="540" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI', 'Helvetica Neue', Inter, Arial, sans-serif" font-size="19" fill="#8e8e93">No privacy policy or accessibility statement</text>
-    <rect x="920" y="518" width="82" height="30" rx="15" fill="#e3f9e8"/>
-    <text x="961" y="538" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI', 'Helvetica Neue', Inter, Arial, sans-serif" font-size="15" font-weight="600" fill="#1f9d48">Closed</text>
-  </g><g class="tmp" style="animation:k13 17s cubic-bezier(.2,.8,.2,1) infinite;opacity:0">
-    <circle cx="206" cy="584" r="7" fill="#d4a000"/>
-    <text x="228" y="590" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI', 'Helvetica Neue', Inter, Arial, sans-serif" font-size="19" fill="#1d1d1f">Fake “Only 3 left!” urgency</text>
-    <rect x="920.8" y="568" width="81.19999999999999" height="30" rx="15" fill="#fff8d6"/>
-    <text x="961.4" y="588" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI', 'Helvetica Neue', Inter, Arial, sans-serif" font-size="15" font-weight="600" fill="#d4a000">Medium</text>
-  </g><g class="fin" style="animation:k14 17s cubic-bezier(.2,.8,.2,1) infinite;opacity:0">
-    <circle cx="206" cy="584" r="10" fill="#34c759"/>
-    <path d="M201.5 584l3 3.2 6-6.4" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-    <text x="228" y="590" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI', 'Helvetica Neue', Inter, Arial, sans-serif" font-size="19" fill="#8e8e93">Fake “Only 3 left!” urgency</text>
-    <rect x="920" y="568" width="82" height="30" rx="15" fill="#e3f9e8"/>
-    <text x="961" y="588" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI', 'Helvetica Neue', Inter, Arial, sans-serif" font-size="15" font-weight="600" fill="#1f9d48">Closed</text>
-  </g><g class="fin" style="animation:k15 17s cubic-bezier(.2,.8,.2,1) infinite;opacity:0">
-  <rect x="182" y="644" width="836" height="68" rx="16" fill="#f5f5f7"/>
-  <text x="202" y="687" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI', 'Helvetica Neue', Inter, Arial, sans-serif" font-size="26" font-weight="700" letter-spacing="-0.5" fill="#1d1d1f">Ready to launch.</text>
-  <text x="998" y="685" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI', 'Helvetica Neue', Inter, Arial, sans-serif" font-size="16" fill="#6e6e73">5 closed · 0 open · not legal advice</text>
+<text x="600" y="208" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI Variable Display', 'Segoe UI', 'Helvetica Neue', Inter, Arial, sans-serif" font-size="15" font-weight="500" fill="#8e8e93">my-store — claude</text><g style="animation:pfade 18s linear infinite">
+  <text x="198" y="282" font-family="'SF Mono', ui-monospace, Menlo, 'Cascadia Mono', Consolas, 'Liberation Mono', monospace" font-size="21" font-weight="600" fill="#0071e3">❯</text>
+  <clipPath id="typeclip"><rect x="226" y="256" width="626.1999999999999" height="36" style="transform-box:fill-box;transform-origin:left;animation:type 18s steps(51) infinite"/></clipPath>
+  <text x="226" y="282" font-family="'SF Mono', ui-monospace, Menlo, 'Cascadia Mono', Consolas, 'Liberation Mono', monospace" font-size="21" fill="#1d1d1f" textLength="622.1999999999999" lengthAdjust="spacingAndGlyphs" clip-path="url(#typeclip)">Make this site safe to launch in Israel and the US.</text>
+  <g class="caret" style="animation:caret 18s steps(51) infinite"><rect x="228" y="262" width="2.5" height="26" rx="1" fill="#0071e3" style="animation:k3 18s linear infinite;"/></g>
+</g><g class="tmp" style="animation:k4 18s cubic-bezier(.22,1,.36,1) infinite;opacity:0"><g transform="translate(206 336)"><g style="animation:spin .9s linear infinite;transform-origin:center"><circle r="8" fill="none" stroke="#e5e5ea" stroke-width="2.5"/><path d="M0 -8a8 8 0 0 1 8 8" fill="none" stroke="#0071e3" stroke-width="2.5" stroke-linecap="round"/></g></g><text x="226" y="342" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI Variable Display', 'Segoe UI', 'Helvetica Neue', Inter, Arial, sans-serif" font-size="18" fill="#6e6e73">Scanning the site like a plaintiff’s lawyer…</text></g><g class="tmp" style="animation:k5 18s cubic-bezier(.22,1,.36,1) infinite;opacity:0"><text x="198" y="342" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI Variable Display', 'Segoe UI', 'Helvetica Neue', Inter, Arial, sans-serif" font-size="18" font-weight="600" fill="#1d1d1f">5 lawsuit triggers found</text></g><g class="tmp" style="animation:k6 18s cubic-bezier(.22,1,.36,1) infinite;opacity:0"><g transform="translate(206 336)"><g style="animation:spin .9s linear infinite;transform-origin:center"><circle r="8" fill="none" stroke="#e5e5ea" stroke-width="2.5"/><path d="M0 -8a8 8 0 0 1 8 8" fill="none" stroke="#0071e3" stroke-width="2.5" stroke-linecap="round"/></g></g><text x="226" y="342" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI Variable Display', 'Segoe UI', 'Helvetica Neue', Inter, Arial, sans-serif" font-size="18" fill="#6e6e73">Closing them in your site’s own design…</text></g><g class="tmp" style="animation:k7 18s cubic-bezier(.22,1,.36,1) infinite;opacity:0"><g transform="translate(206 336)"><g style="animation:spin .9s linear infinite;transform-origin:center"><circle r="8" fill="none" stroke="#e5e5ea" stroke-width="2.5"/><path d="M0 -8a8 8 0 0 1 8 8" fill="none" stroke="#0071e3" stroke-width="2.5" stroke-linecap="round"/></g></g><text x="226" y="342" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI Variable Display', 'Segoe UI', 'Helvetica Neue', Inter, Arial, sans-serif" font-size="18" fill="#6e6e73">Cross-examining its own fixes…</text></g><g class="fin" style="animation:k9 18s cubic-bezier(.22,1,.36,1) infinite;opacity:0">
+  <text x="818" y="342" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI Variable Display', 'Segoe UI', 'Helvetica Neue', Inter, Arial, sans-serif" font-size="14" font-weight="500" fill="#8e8e93">Lawsuit exposure</text>
+  <rect x="832" y="331" width="170" height="8" rx="4" fill="#f0f0f3"/>
+  <rect x="832" y="331" width="170" height="8" rx="4" fill="#34c759" class="lowbar" style="animation:k10 18s cubic-bezier(.22,1,.36,1) infinite;transform-box:fill-box;transform-origin:left"/>
+  <g class="tmp" style="animation:k8 18s linear infinite;"><rect x="832" y="331" width="170" height="8" rx="4" fill="url(#gBar)" style="animation:k11 18s cubic-bezier(.22,1,.36,1) infinite;transform-box:fill-box;transform-origin:left"/></g>
+</g><g class="tmp" style="animation:k12 18s cubic-bezier(.22,1,.36,1) infinite;opacity:0"><text x="1002" y="368" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI Variable Display', 'Segoe UI', 'Helvetica Neue', Inter, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing=".6" fill="#ff3b30">HIGH</text></g><g class="fin" style="animation:k13 18s cubic-bezier(.22,1,.36,1) infinite;opacity:0"><text x="1002" y="368" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI Variable Display', 'Segoe UI', 'Helvetica Neue', Inter, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing=".6" fill="#1f9d48">LOW</text></g><g class="tmp" style="animation:k14 18s cubic-bezier(.22,1,.36,1) infinite;opacity:0">
+    <circle cx="206" cy="396" r="7" fill="#ff3b30"/>
+    <text x="228" y="402" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI Variable Display', 'Segoe UI', 'Helvetica Neue', Inter, Arial, sans-serif" font-size="19" fill="#1d1d1f">Meta Pixel fires before cookie consent</text>
+    <rect x="902.4" y="380" width="99.6" height="30" rx="15" fill="#ffe9e7"/>
+    <text x="952.2" y="400" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI Variable Display', 'Segoe UI', 'Helvetica Neue', Inter, Arial, sans-serif" font-size="15" font-weight="600" fill="#ff3b30">Critical</text>
+  </g><g class="fin" style="animation:k16 18s cubic-bezier(.22,1,.36,1) infinite;opacity:0">
+    <g class="pop" style="animation:k15 18s cubic-bezier(.34,1.56,.64,1) infinite;transform-box:fill-box;transform-origin:center"><circle cx="206" cy="396" r="10" fill="#34c759"/>
+    <path d="M201.5 396l3 3.2 6-6.4" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <text x="228" y="402" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI Variable Display', 'Segoe UI', 'Helvetica Neue', Inter, Arial, sans-serif" font-size="19" fill="#8e8e93">Meta Pixel fires before cookie consent</text>
+    <rect x="920" y="380" width="82" height="30" rx="15" fill="#e3f9e8"/>
+    <text x="961" y="400" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI Variable Display', 'Segoe UI', 'Helvetica Neue', Inter, Arial, sans-serif" font-size="15" font-weight="600" fill="#1f9d48">Closed</text>
+  </g><g class="tmp" style="animation:k17 18s cubic-bezier(.22,1,.36,1) infinite;opacity:0">
+    <circle cx="206" cy="446" r="7" fill="#ff9500"/>
+    <text x="228" y="452" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI Variable Display', 'Segoe UI', 'Helvetica Neue', Inter, Arial, sans-serif" font-size="19" fill="#1d1d1f">14 images without alt text</text>
+    <rect x="939.2" y="430" width="62.8" height="30" rx="15" fill="#fff2df"/>
+    <text x="970.6" y="450" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI Variable Display', 'Segoe UI', 'Helvetica Neue', Inter, Arial, sans-serif" font-size="15" font-weight="600" fill="#ff9500">High</text>
+  </g><g class="fin" style="animation:k19 18s cubic-bezier(.22,1,.36,1) infinite;opacity:0">
+    <g class="pop" style="animation:k18 18s cubic-bezier(.34,1.56,.64,1) infinite;transform-box:fill-box;transform-origin:center"><circle cx="206" cy="446" r="10" fill="#34c759"/>
+    <path d="M201.5 446l3 3.2 6-6.4" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <text x="228" y="452" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI Variable Display', 'Segoe UI', 'Helvetica Neue', Inter, Arial, sans-serif" font-size="19" fill="#8e8e93">14 images without alt text</text>
+    <rect x="920" y="430" width="82" height="30" rx="15" fill="#e3f9e8"/>
+    <text x="961" y="450" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI Variable Display', 'Segoe UI', 'Helvetica Neue', Inter, Arial, sans-serif" font-size="15" font-weight="600" fill="#1f9d48">Closed</text>
+  </g><g class="tmp" style="animation:k20 18s cubic-bezier(.22,1,.36,1) infinite;opacity:0">
+    <circle cx="206" cy="496" r="7" fill="#ff9500"/>
+    <text x="228" y="502" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI Variable Display', 'Segoe UI', 'Helvetica Neue', Inter, Arial, sans-serif" font-size="19" fill="#1d1d1f">Newsletter checkbox is pre-ticked</text>
+    <rect x="939.2" y="480" width="62.8" height="30" rx="15" fill="#fff2df"/>
+    <text x="970.6" y="500" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI Variable Display', 'Segoe UI', 'Helvetica Neue', Inter, Arial, sans-serif" font-size="15" font-weight="600" fill="#ff9500">High</text>
+  </g><g class="fin" style="animation:k22 18s cubic-bezier(.22,1,.36,1) infinite;opacity:0">
+    <g class="pop" style="animation:k21 18s cubic-bezier(.34,1.56,.64,1) infinite;transform-box:fill-box;transform-origin:center"><circle cx="206" cy="496" r="10" fill="#34c759"/>
+    <path d="M201.5 496l3 3.2 6-6.4" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <text x="228" y="502" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI Variable Display', 'Segoe UI', 'Helvetica Neue', Inter, Arial, sans-serif" font-size="19" fill="#8e8e93">Newsletter checkbox is pre-ticked</text>
+    <rect x="920" y="480" width="82" height="30" rx="15" fill="#e3f9e8"/>
+    <text x="961" y="500" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI Variable Display', 'Segoe UI', 'Helvetica Neue', Inter, Arial, sans-serif" font-size="15" font-weight="600" fill="#1f9d48">Closed</text>
+  </g><g class="tmp" style="animation:k23 18s cubic-bezier(.22,1,.36,1) infinite;opacity:0">
+    <circle cx="206" cy="546" r="7" fill="#ff9500"/>
+    <text x="228" y="552" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI Variable Display', 'Segoe UI', 'Helvetica Neue', Inter, Arial, sans-serif" font-size="19" fill="#1d1d1f">No privacy policy or accessibility statement</text>
+    <rect x="939.2" y="530" width="62.8" height="30" rx="15" fill="#fff2df"/>
+    <text x="970.6" y="550" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI Variable Display', 'Segoe UI', 'Helvetica Neue', Inter, Arial, sans-serif" font-size="15" font-weight="600" fill="#ff9500">High</text>
+  </g><g class="fin" style="animation:k25 18s cubic-bezier(.22,1,.36,1) infinite;opacity:0">
+    <g class="pop" style="animation:k24 18s cubic-bezier(.34,1.56,.64,1) infinite;transform-box:fill-box;transform-origin:center"><circle cx="206" cy="546" r="10" fill="#34c759"/>
+    <path d="M201.5 546l3 3.2 6-6.4" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <text x="228" y="552" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI Variable Display', 'Segoe UI', 'Helvetica Neue', Inter, Arial, sans-serif" font-size="19" fill="#8e8e93">No privacy policy or accessibility statement</text>
+    <rect x="920" y="530" width="82" height="30" rx="15" fill="#e3f9e8"/>
+    <text x="961" y="550" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI Variable Display', 'Segoe UI', 'Helvetica Neue', Inter, Arial, sans-serif" font-size="15" font-weight="600" fill="#1f9d48">Closed</text>
+  </g><g class="tmp" style="animation:k26 18s cubic-bezier(.22,1,.36,1) infinite;opacity:0">
+    <circle cx="206" cy="596" r="7" fill="#d4a000"/>
+    <text x="228" y="602" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI Variable Display', 'Segoe UI', 'Helvetica Neue', Inter, Arial, sans-serif" font-size="19" fill="#1d1d1f">Fake “Only 3 left!” urgency</text>
+    <rect x="920.8" y="580" width="81.19999999999999" height="30" rx="15" fill="#fff8d6"/>
+    <text x="961.4" y="600" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI Variable Display', 'Segoe UI', 'Helvetica Neue', Inter, Arial, sans-serif" font-size="15" font-weight="600" fill="#d4a000">Medium</text>
+  </g><g class="fin" style="animation:k28 18s cubic-bezier(.22,1,.36,1) infinite;opacity:0">
+    <g class="pop" style="animation:k27 18s cubic-bezier(.34,1.56,.64,1) infinite;transform-box:fill-box;transform-origin:center"><circle cx="206" cy="596" r="10" fill="#34c759"/>
+    <path d="M201.5 596l3 3.2 6-6.4" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <text x="228" y="602" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI Variable Display', 'Segoe UI', 'Helvetica Neue', Inter, Arial, sans-serif" font-size="19" fill="#8e8e93">Fake “Only 3 left!” urgency</text>
+    <rect x="920" y="580" width="82" height="30" rx="15" fill="#e3f9e8"/>
+    <text x="961" y="600" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI Variable Display', 'Segoe UI', 'Helvetica Neue', Inter, Arial, sans-serif" font-size="15" font-weight="600" fill="#1f9d48">Closed</text>
+  </g><g class="fin" style="animation:k32 18s cubic-bezier(.22,1,.36,1) infinite;opacity:0">
+  <rect x="182" y="646" width="836" height="76" rx="18" fill="#f2fbf4" stroke="#d3f0db"/>
+  <circle cx="212" cy="682" r="16" fill="#34c759" class="fill" style="animation:k31 18s linear infinite;"/>
+  <circle cx="212" cy="682" r="16" fill="none" stroke="#34c759" stroke-width="3" stroke-dasharray="101" stroke-linecap="round" transform="rotate(-90 212 682)" class="draw" style="animation:k29 18s cubic-bezier(.22,1,.36,1) infinite;"/>
+  <path d="M205 682.5l4.8 4.8 9.5-10" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="26" class="draw" style="animation:k30 18s cubic-bezier(.22,1,.36,1) infinite;"/>
+  <text x="242" y="691" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI Variable Display', 'Segoe UI', 'Helvetica Neue', Inter, Arial, sans-serif" font-size="28" font-weight="700" letter-spacing="-0.6" fill="#1d1d1f">Ready to launch.</text>
+  <text x="998" y="690" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI Variable Display', 'Segoe UI', 'Helvetica Neue', Inter, Arial, sans-serif" font-size="16" fill="#6e6e73">0 open · cross-examined · not legal advice</text>
 </g>
 </svg>

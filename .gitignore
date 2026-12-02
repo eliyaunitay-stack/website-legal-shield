@@ -2,3 +2,4 @@ node_modules/
 .legal-shield/
 legal-audit*.md
 .DS_Store
+promo/
